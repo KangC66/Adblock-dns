@@ -211,3 +211,33 @@
 @@||geo.asus.com^
 @@||tos-lf-x.snssdk.com^$important
 @@||xfile2.a.88cdn.com^$important
+! ====================== 迅雷 P2P / BT / 磁力 白名单（AdGuard Home）======================
+! Hub节点调度（P2P peer列表）
+@@||hub5pnc.sandai.net^
+@@||hub5btmain.sandai.net^
+@@||hub5emu.sandai.net^
+@@||hub4t.sandai.net^
+@@||hub4u.sandai.net^
+@@||idx.m.hub.sandai.net^
+@@||cncidx.m.hub.sandai.net^
+
+! NAT/STUN 探测（公网/内网识别，影响P2P打洞）
+@@||statnat1.sandai.net^
+@@||statnat2.sandai.net^
+
+! ED2K/电驴相关调度
+@@||ed2k.sandai.net^
+
+! 迅雷基础加速节点（P2SP）
+@@||g1.sandai.net^
+@@||g2.sandai.net^
+@@||g3.sandai.net^
+@@||g4.sandai.net^
+
+! 迅雷基础业务域名（不建议拦截，否则会员/离线加速失效）
+@@||api.xunlei.com^
+@@||portal.xunlei.com^
+@@||dl.xunlei.com^
+@@||p2p.xunlei.com^
+@@||p2sp.xunlei.com^
+
