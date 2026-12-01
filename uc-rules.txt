@@ -1,3 +1,10 @@
+||*-reading-ad.qznovelvod.com^
+||*-ad-sign.byteimg.com^
+||ads*-normal-l*.zijieapi.com^
+||*-misc-l*.fqnovel.com^
+||cdnhwczba04.com^
+
+
 ||go.chynet.net^
 ! 微软广告推荐（Windows 推荐、锁屏推荐、Edge 推荐位）
 ||fd.api.iris.microsoft.com^
@@ -14,13 +21,10 @@
 ||site.browser.360.cn^
 ||pangolin-sdk-toutiao.com^
 ||pglstatp-toutiao.com^
-
-
 ||missile.iytcdn.com^
 ||ssp.iytcdn.com^$important
 ||abconfig.51wnl-cq.com^
 ||youxi.xunlei.com^$important
-
 ! ===== 一、字节系 / 穿山甲广告 SDK 打点、归因、监测 =====
 ||whoami.akamai.net^$important
 ||is.snssdk.com^
