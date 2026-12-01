@@ -1,3 +1,21 @@
+||go.chynet.net^
+! 微软广告推荐（Windows 推荐、锁屏推荐、Edge 推荐位）
+||fd.api.iris.microsoft.com^
+! Edge 新标签页资讯流（含大量信息流广告位）
+||api.msn.cn^
+||c.msn.cn^
+||assets.msn.cn^
+||img-s.msn.cn^
+||ntp.msn.cn^
+||img-s-msn-com.akamaized.net^
+! MuMu 模拟器埋点上报（不影响模拟器启动和游戏）
+||report.mumu.nie.netease.com^
+! 360 浏览器导航推广位
+||site.browser.360.cn^
+||pangolin-sdk-toutiao.com^
+||pglstatp-toutiao.com^
+
+
 ||missile.iytcdn.com^
 ||ssp.iytcdn.com^$important
 ||abconfig.51wnl-cq.com^
