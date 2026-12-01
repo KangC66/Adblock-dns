@@ -38,21 +38,6 @@
 ||f2-fe-tos.pglistatp-toutiao.com^
 ||ifal-tos-bytescm.com^
 
-||douyincdn.com^
-||douyinliving.com^
-
-! ===== 二、广告素材视频拉流 CDN（特征前缀，AdGuard Home 用通配符匹配） =====
-||pull-flv-spe-*.douyincdn.com^
-||pull-tsl-spe-*.douyincdn.com^
-||pull-flv-spe-*.douyinliving.com^
-||pull-tsl-spe-*.douyinliving.com^
-||pull-flv-enc.douyincdn.com^
-||pull-flv-f11-caster.douyincdn.com^
-||pull-rtmp-*.douyinliving.com^
-||pull-flv-c26.douyincdn.com^
-||pull-tsl-126.douyincdn.com^
-||pull-tsl-c26.douyincdn.com^
-
 ! ===== 三、腾讯 / 优量汇广告与 SDK =====
 ||apd-pcdnwxlogin.teg.tencent-cloud.net^
 ||apd-pcdnwxnat.teg.tencent-cloud.net^
