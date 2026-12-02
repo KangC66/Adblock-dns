@@ -1,3 +1,37 @@
+||cdnhwczba04.com^
+! ===== 红果/番茄 · A档 广告接口与上报 =====
+||pangolin-sdk-toutiao.com^
+||pangolin-sdk-toutiao1.com^
+||pangolin.snssdk.com^
+||pglstatp-toutiao.com^
+||extlog.snssdk.com^
+||gurd.snssdk.com^
+||bds.snssdk.com^
+||dig.bdurl.net^
+||byteorge.com^
+||bytegoofy.com^
+! ===== 红果/番茄 · B档 自有广告位（务必按子域，别拦母域）=====
+||*-reading-ad.qznovelvod.com^
+||*-ad-sign.byteimg.com^
+||ads*-normal-l*.zijieapi.com^
+||*-misc-l*.fqnovel.com^
+! ===== 红果/番茄 · C档 慎用 =====
+||i.snssdk.com^
+||is.snssdk.com^
+||mcs.snssdk.com^
+||sf3-ttcdn-tos.pstatp.com^
+||*-iosreadingvideo.qznovelvod.com^
+
+! 红果活动/杂项配置（社区名单里拦这个去广告）
+||*-misc-l*.fqnovel.com^
+
+! 激励任务与广告任务接口
+||ads*-normal-l*.zijieapi.com^
+||pangolin-sdk-toutiao.com^
+
+! 任务里的应用拉活/推广跳转
+||pglstatp-toutiao.com^
+
 ||*-reading-ad.qznovelvod.com^
 ||*-ad-sign.byteimg.com^
 ||ads*-normal-l*.zijieapi.com^
