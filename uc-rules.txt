@@ -150,3 +150,8 @@
 @@||feishu.net^
 @@||feishucdn.com^
 @@||larksuite.com^
+@@||hub5pnc.sandai.net^
+@@||hub5btmain.sandai.net^
+@@||hub5emu.sandai.net^
+@@||idx.m.hub.sandai.net^
+@@||p2sp.xunlei.com^
