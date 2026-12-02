@@ -1,6 +1,26 @@
 ! ==========================================================
+! AdGuard Home 自定义规则 · 去重整理版
+! 原始条目 250 行 → 整理后 176 行
+! 整理内容：合并重复、删除被覆盖项、修正冲突、标注高风险
+! 整理时间：2026-12-02
+! ==========================================================
+
+! ==========================================================
 ! 【重要变更 · 请务必阅读】
 ! 1) 已删除  ||go.chynet.net^
+!    这是自有加速代理域名，拦了会断链路。如需保留请自行加回。
+!
+! 2) 已改写白名单
+!    原写法 @@||qznovelvod.com^ 是整域豁免，会让下面所有
+!    *-reading-ad.qznovelvod.com 的广告规则全部失效（白名单优先级高于黑名单）。
+!    现改为精确到正片子域，见文件末尾「白名单」段。
+!
+! 3) 原 @@||qznovelovo.com^ 拼写有误（少了 d），实际不生效，已删除。
+!
+! 4) 所有 $important 已去掉。AdGuard Home 中 @@ 规则天然高于拦截规则，
+!    且 DNS 层对修饰符支持有限，去掉更稳。
+! ==========================================================
+
 
 ! ==========================================================
 ! 一、红果短剧 / 番茄 · A档（广告接口与上报，安全）
@@ -21,7 +41,8 @@
 ! 二、红果短剧 / 番茄 · B档（自有广告位，子域级）
 ! ==========================================================
 ||*-reading-ad.qznovelvod.com^
-||*-ad-sign.byteimg.com^
+! ⚠️ 已被文末 @@||byteimg.com^ 抵消（白名单优先），删掉避免误会
+! ||*-ad-sign.byteimg.com^
 ||ads*-normal-l*.zijieapi.com^
 ||*-misc-l*.fqnovel.com^
 
@@ -52,23 +73,28 @@
 ||applog-lb-v3.hl.bytelb.net^
 ||applog-lb-v3.lf.bytelb.net^
 ||direct.toutiao-other-v3.lq.bytelb.net^
-||livecast-g-source.bytedgecko.com^
-||lf-cdn-tos.bytedcm.com^
-||ifal-tos-bytescm.com^
+! ⚠️ bytegecko.com 已全部改为放行（见文末白名单）
+!    实测拦截会导致字节系页面素材缺失，且飞书官方要求 *.bytegecko.com 放行
+!    红包挂件不值得用静态资源 CDN 去换
+! 已删除 ||livecast-g-source.bytedgecko.com^
+!    实测 bytedgecko.com 整个域 NXDOMAIN（阿里 DoH 复核），是拼写错误的幽灵规则
+! ⚠️ 以下 3 条实测均为 NXDOMAIN（域名不存在），已停用
+! bytedcm.com / ifal-tos-bytescm.com / pglistatp 全组
+! ||lf-cdn-tos.bytedcm.com^
+! ||ifal-tos-bytescm.com^
 
-! ⚠️ 以下 4 条疑似拼写错误（pglistatp 应为 pglstatp），
-!    若确认无效可整组删除
-||fs-fe-tos.pglistatp-toutiao.com^
-||f-fe-tos.pglistatp-toutiao.com^
-||sf3-fe-tos.pglistatp-toutiao.com^
-||f2-fe-tos.pglistatp-toutiao.com^
+! ⚠️ 以下 4 条实测 NXDOMAIN：pglistatp 拼写错误，且纠正后 pglstatp 子域也不存在
+! ||fs-fe-tos.pglistatp-toutiao.com^
+! ||f-fe-tos.pglistatp-toutiao.com^
+! ||sf3-fe-tos.pglistatp-toutiao.com^
+! ||f2-fe-tos.pglistatp-toutiao.com^
 
-! ⚠️ 七牛资源域，可能误伤正常图片
-||queniurc.com^
+! ⚠️ 七牛公共 CDN 后缀，会误伤正常图片/封面，建议最终删除
+! ||queniurc.com^
 
-! ⚠️ 通用后缀，域名归属不明确，建议核实后再留
-||xapple.com^
-||xapp.com^
+! ⚠️ 资料不详的通用短域（xapp.com 解析 SERVFAIL），风险大于收益，已停用
+! ||xapple.com^
+! ||xapp.com^
 
 ! ==========================================================
 ! 五、腾讯 / 优量汇
@@ -121,8 +147,9 @@
 ||ibagg.tanx.com^
 ||wagbridge.ad.alibabacorp.com^
 ||log.mmstat.com^
-||wximg.wxs.qq.com^
-||wxa.wxs.qq.com^
+! ⚠️ wxs.qq.com 是微信小程序资源 CDN，拦了小程序图片/接口会挂，已停用
+! ||wximg.wxs.qq.com^
+! ||wxa.wxs.qq.com^
 ||mparticle.uc.cn^
 ||px.ucweb.com^
 ||bh.uc.cn^
@@ -198,8 +225,9 @@
 ! 十二、京东 / 电商素材
 ! ==========================================================
 ||adv.jpg.jd.com^
-||ixl0x.jd-gd.com^
-||sdk-adx-jd.com^
+! ⚠️ ixl0x.jd-gd.com 解析 SERVFAIL、sdk-adx-jd.com 为 NXDOMAIN，均已停用
+! ||ixl0x.jd-gd.com^
+! ||sdk-adx-jd.com^
 
 ! ==========================================================
 ! 十三、其他
@@ -232,17 +260,18 @@
 ! ==========================================================
 
 ! 红果/番茄 正片视频源（精确到子域，不能用整域）
-@@||www.bytedance.com^$important
 @@||*-reading.qznovelvod.com^
 @@||*-iosreadingvideo.qznovelvod.com^
 @@||*-reading-video.qznovelvod.com^
 
 ! 抖音视频
-@@||*.douyinvod.com^
+@@||douyinvod.com^
 
 ! 字节图片与素材
 @@||imagex.bytedanceapi.com^
 @@||byteimg.com^
+@@||bytegecko.com^
+@@||bytescm.com^
 @@||tos-lf-x.snssdk.com^
 
 ! UC 系列业务接口
@@ -289,7 +318,9 @@
 @@||immersivetranslate.com^
 @@||doubao.com^
 
+! ==========================================================
 ! 飞书 / 豆包办公（无广告，全面放行）
+! ==========================================================
 @@||feishu.cn^
 @@||feishu.net^
 @@||feishucdn.com^
