@@ -1,30 +1,3 @@
-! ==========================================================
-! AdGuard Home 自定义规则 · 去重整理版
-! 原始条目 250 行 → 整理后 176 行
-! 整理内容：合并重复、删除被覆盖项、修正冲突、标注高风险
-! 整理时间：2026-12-02
-! ==========================================================
-
-! ==========================================================
-! 【重要变更 · 请务必阅读】
-! 1) 已删除  ||go.chynet.net^
-!    这是自有加速代理域名，拦了会断链路。如需保留请自行加回。
-!
-! 2) 已改写白名单
-!    原写法 @@||qznovelvod.com^ 是整域豁免，会让下面所有
-!    *-reading-ad.qznovelvod.com 的广告规则全部失效（白名单优先级高于黑名单）。
-!    现改为精确到正片子域，见文件末尾「白名单」段。
-!
-! 3) 原 @@||qznovelovo.com^ 拼写有误（少了 d），实际不生效，已删除。
-!
-! 4) 所有 $important 已去掉。AdGuard Home 中 @@ 规则天然高于拦截规则，
-!    且 DNS 层对修饰符支持有限，去掉更稳。
-! ==========================================================
-
-
-! ==========================================================
-! 一、红果短剧 / 番茄 · A档（广告接口与上报，安全）
-! ==========================================================
 ||pangolin-sdk-toutiao.com^
 ||pangolin-sdk-toutiao1.com^
 ||pangolin-sdk-toutiao-b.com^
@@ -36,35 +9,13 @@
 ||dig.bdurl.net^
 ||byteorge.com^
 ||bytegoofy.com^
-
-! ==========================================================
-! 二、红果短剧 / 番茄 · B档（自有广告位，子域级）
-! ==========================================================
 ||*-reading-ad.qznovelvod.com^
-! ⚠️ 已被文末 @@||byteimg.com^ 抵消（白名单优先），删掉避免误会
-! ||*-ad-sign.byteimg.com^
 ||ads*-normal-l*.zijieapi.com^
 ||*-misc-l*.fqnovel.com^
-
-! ==========================================================
-! 三、红果短剧 / 番茄 · C档（慎用，可能误伤封面图）
-! ==========================================================
 ||i.snssdk.com^
 ||is.snssdk.com^
 ||mcs.snssdk.com^
 ||sf3-ttcdn-tos.pstatp.com^
-
-! 正片视频源，拦了会掉画质/重载，建议保持注释
-! ||*-iosreadingvideo.qznovelvod.com^
-
-! cdnhwczba04.com 是抖音直播在华为云 CDN 的客户后缀，
-! 拦了会让抖音直播打不开。确定不用抖音直播再启用。
-! ||cdnhwczba04.com^
-
-! ==========================================================
-! 四、字节系 / 穿山甲 · 打点、归因、素材
-! （api-access.* / log-api.* 已被上面的 pangolin-sdk-toutiao.com 覆盖，删除）
-! ==========================================================
 ||oceanengine.com^
 ||mon.toutiaocloud.net^
 ||mon.toutiaocloud.com^
@@ -73,45 +24,12 @@
 ||applog-lb-v3.hl.bytelb.net^
 ||applog-lb-v3.lf.bytelb.net^
 ||direct.toutiao-other-v3.lq.bytelb.net^
-! ⚠️ bytegecko.com 已全部改为放行（见文末白名单）
-!    实测拦截会导致字节系页面素材缺失，且飞书官方要求 *.bytegecko.com 放行
-!    红包挂件不值得用静态资源 CDN 去换
-! 已删除 ||livecast-g-source.bytedgecko.com^
-!    实测 bytedgecko.com 整个域 NXDOMAIN（阿里 DoH 复核），是拼写错误的幽灵规则
-! ⚠️ 以下 3 条实测均为 NXDOMAIN（域名不存在），已停用
-! bytedcm.com / ifal-tos-bytescm.com / pglistatp 全组
-! ||lf-cdn-tos.bytedcm.com^
-! ||ifal-tos-bytescm.com^
-
-! ⚠️ 以下 4 条实测 NXDOMAIN：pglistatp 拼写错误，且纠正后 pglstatp 子域也不存在
-! ||fs-fe-tos.pglistatp-toutiao.com^
-! ||f-fe-tos.pglistatp-toutiao.com^
-! ||sf3-fe-tos.pglistatp-toutiao.com^
-! ||f2-fe-tos.pglistatp-toutiao.com^
-
-! ⚠️ 七牛公共 CDN 后缀，会误伤正常图片/封面，建议最终删除
-! ||queniurc.com^
-
-! ⚠️ 资料不详的通用短域（xapp.com 解析 SERVFAIL），风险大于收益，已停用
-! ||xapple.com^
-! ||xapp.com^
-
-! ==========================================================
-! 五、腾讯 / 优量汇
-! ==========================================================
 ||e.qq.com^
 ||adnet.qq.com^
 ||ad.qq.com^
 ||ylh.qq.com^
 ||apd-pcdnwxlogin.teg.tencent-cloud.net^
 ||apd-pcdnwxnat.teg.tencent-cloud.net^
-
-! ⚠️ log.qq.com 同时承载登录/安全类上报，拦了偶发异常，建议注释
-! ||log.qq.com^
-
-! ==========================================================
-! 六、第三方归因 / RTB / 遥测
-! ==========================================================
 ||app.adjust.com^
 ||app.appsflyer.com^
 ||id.adbug.net^
@@ -129,45 +47,22 @@
 ||profile.gc-gale.com^
 ||zqtekun.uyunad.com^
 ||sentry.io^
-
-! ⚠️ onetrust / privacy-mgmt 是 Cookie 同意管理平台（合规弹窗），
-!    拦了不会少广告，反而可能让同意弹窗不出现，不建议拦
-! ||onetrust.com^
-! ||cookiepro.com^
-! ||privacy-mgmt.com^
-
-! ⚠️ 纯探测类，拦了影响部分分流脚本判断，建议注释
-! ||whoami.akamai.net^
-
-! ==========================================================
-! 七、阿里 / 淘宝 / Tanx
-! ==========================================================
 ||tanx.com^
 ||opebhs.tanx.com^
 ||ibagg.tanx.com^
 ||wagbridge.ad.alibabacorp.com^
 ||log.mmstat.com^
-! ⚠️ wxs.qq.com 是微信小程序资源 CDN，拦了小程序图片/接口会挂，已停用
-! ||wximg.wxs.qq.com^
-! ||wxa.wxs.qq.com^
+||wxa.wxs.qq.com^
 ||mparticle.uc.cn^
 ||px.ucweb.com^
 ||bh.uc.cn^
 ||etao.com^
-
-! ==========================================================
-! 八、Soul 广告 / 归因
-! ==========================================================
 ||soul-ad.soulapp.cn^
 ||ad-r.soulapp.cn^
 ||ad-effect-phone.soulapp.cn^
 ||ad-advertiser.soulapp.cn^
 ||data-collector.soulapp.cn^
 ||insight.soulapp.cn^
-
-! ==========================================================
-! 九、咪咕 / 墨迹
-! ==========================================================
 ||adx.v3w.mojichina.com^
 ||ad.api.moji.com^
 ||adlaunch.moji.com^
@@ -175,10 +70,6 @@
 ||adxserver.ad.cmvideo.cn^
 ||ad.cmvideo.cn^
 ||v1.log.moji.com^
-
-! ==========================================================
-! 十、UC / 书旗
-! ==========================================================
 ||order.sm.cn^
 ||cm.sm.cn^
 ||corder.sm.cn^
@@ -203,10 +94,6 @@
 ||lbhp-tsp.uc.cn^
 ||bj2cu.u3.ucweb.com^
 ||zblb.uc123.com^
-
-! ==========================================================
-! 十一、igrowth / yunxish 广告聚合
-! ==========================================================
 ||ads.igrowth.cn^
 ||ads-ak.igrowth.cn^
 ||lrtb.igrowth.cn^
@@ -220,18 +107,6 @@
 ||istar.shipuqiu-resource.11222.cn^
 ||render-resource.11222.cn^
 ||cpc-service-square.58iclick.com^
-
-! ==========================================================
-! 十二、京东 / 电商素材
-! ==========================================================
-||adv.jpg.jd.com^
-! ⚠️ ixl0x.jd-gd.com 解析 SERVFAIL、sdk-adx-jd.com 为 NXDOMAIN，均已停用
-! ||ixl0x.jd-gd.com^
-! ||sdk-adx-jd.com^
-
-! ==========================================================
-! 十三、其他
-! ==========================================================
 ||baidu-ad.com^
 ||integralwall.baidu.com^
 ||adjs-default-scd.e.kuaishou.com^
@@ -249,48 +124,26 @@
 ||logifier.doubao.com^
 ||mssdk.volces.com.queniusz.com^
 
-! ⚠️ 域名可疑（.id 后缀 + 随机字母），确认来源后再决定
-! ||lsp.janpdj.id^
 
-
-! ==========================================================
-! 【白名单】正片 / 资源 / 业务豁免
-! 注意：AdGuard Home 中 @@ 规则天然优先于拦截规则，
-!       位置放在末尾只是为了便于阅读，不影响优先级。
-! ==========================================================
-
-! 红果/番茄 正片视频源（精确到子域，不能用整域）
 @@||*-reading.qznovelvod.com^
 @@||*-iosreadingvideo.qznovelvod.com^
 @@||*-reading-video.qznovelvod.com^
-
-! 抖音视频
 @@||douyinvod.com^
-
-! 字节图片与素材
 @@||imagex.bytedanceapi.com^
 @@||byteimg.com^
 @@||bytegecko.com^
 @@||bytescm.com^
 @@||tos-lf-x.snssdk.com^
-
-! UC 系列业务接口
 @@||drama-api.uc.cn^
 @@||story-api.uc.cn^
 @@||napi.uc.cn^
 @@||coral-task.uc.cn^
-
-! 其他业务豁免
 @@||pan.quark.cn^
 @@||mclick.simba.taobao.com^
 @@||weather.api.moji.com^
 @@||yasuo.360.cn^
 @@||geo.asus.com^
 @@||xfile2.a.88cdn.com^
-
-! ==========================================================
-! 迅雷 P2P / BT / 磁力
-! ==========================================================
 @@||hub5pnc.sandai.net^
 @@||hub5btmain.sandai.net^
 @@||hub5emu.sandai.net^
@@ -310,17 +163,9 @@
 @@||dl.xunlei.com^
 @@||p2p.xunlei.com^
 @@||p2sp.xunlei.com^
-
-! ==========================================================
-! 自有域名（请确认后保留）
-! ==========================================================
 @@||chynet.net^
 @@||immersivetranslate.com^
 @@||doubao.com^
-
-! ==========================================================
-! 飞书 / 豆包办公（无广告，全面放行）
-! ==========================================================
 @@||feishu.cn^
 @@||feishu.net^
 @@||feishucdn.com^
