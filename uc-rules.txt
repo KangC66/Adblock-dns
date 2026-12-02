@@ -52,7 +52,6 @@
 ||applog-lb-v3.hl.bytelb.net^
 ||applog-lb-v3.lf.bytelb.net^
 ||direct.toutiao-other-v3.lq.bytelb.net^
-||bytegecko.com^
 ||livecast-g-source.bytedgecko.com^
 ||lf-cdn-tos.bytedcm.com^
 ||ifal-tos-bytescm.com^
