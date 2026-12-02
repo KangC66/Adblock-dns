@@ -288,8 +288,9 @@
 @@||chynet.net^
 @@||immersivetranslate.com^
 @@||doubao.com^
-@@||www.bytedance.com^$important
-@@||n98-lf-cdn-tos-ncdn.bytegecko.com^$important
-@@||www.bytedance.com.queniurc.com^$important
-@@||accounts.feishu.cn^$important
-@@||www.feishu.cn^$important
+
+! 飞书 / 豆包办公（无广告，全面放行）
+@@||feishu.cn^
+@@||feishu.net^
+@@||feishucdn.com^
+@@||larksuite.com^
