@@ -233,6 +233,7 @@
 ! ==========================================================
 
 ! 红果/番茄 正片视频源（精确到子域，不能用整域）
+@@||www.bytedance.com^$important
 @@||*-reading.qznovelvod.com^
 @@||*-iosreadingvideo.qznovelvod.com^
 @@||*-reading-video.qznovelvod.com^
