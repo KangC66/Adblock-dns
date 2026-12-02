@@ -289,3 +289,8 @@
 @@||chynet.net^
 @@||immersivetranslate.com^
 @@||doubao.com^
+@@||www.bytedance.com^$important
+@@||n98-lf-cdn-tos-ncdn.bytegecko.com^$important
+@@||www.bytedance.com.queniurc.com^$important
+@@||accounts.feishu.cn^$important
+@@||www.feishu.cn^$important
