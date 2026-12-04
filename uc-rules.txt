@@ -1,9 +1,12 @@
+
+||webcast5-open-hl.douyin.com^
+||p3-webcast.douyinpic.com^
+||ydycdn.cn^
+
 ||toutiaostatic.com^$important
 ||lf26-stark-cdn.bdgp.cc^
 ||superpande.com^
 ||douyinliving.com^
-
-
 ||pangolin-sdk-toutiao.com^
 ||pangolin-sdk-toutiao1.com^
 ||pangolin-sdk-toutiao-b.com^
@@ -136,7 +139,9 @@
 @@||douyinvod.com^
 @@||imagex.bytedanceapi.com^
 @@||bytedance.com^$important
-@@||byteimg.com^
+@@||p3-novel.byteimg.com^
+@@||p6-novel.byteimg.com^
+@@||p*-novel-sign.byteimg.com^
 @@||bytegecko.com^
 @@||bytescm.com^
 @@||tos-lf-x.snssdk.com^
