@@ -127,7 +127,6 @@
 ||hzshudian.com^
 ||ngfts.lge.com^
 ||events.telemetry.data.nvidia.cn^
-||logifier.doubao.com^
 ||mssdk.volces.com.queniusz.com^
 
 
@@ -136,6 +135,7 @@
 @@||*-reading-video.qznovelvod.com^
 @@||douyinvod.com^
 @@||imagex.bytedanceapi.com^
+@@||bytedance.com^$important
 @@||byteimg.com^
 @@||bytegecko.com^
 @@||bytescm.com^
