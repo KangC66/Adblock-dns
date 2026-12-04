@@ -1,4 +1,8 @@
 
+||p3-ad-sign.byteimg.com^          
+||wanzi.com^
+
+
 ||pureniox.cn^
 ||qrstuvwxyzab.com^
 ||pureniox.cn^
@@ -18,7 +22,7 @@
 ||byteorge.com^
 ||bytegoofy.com^
 ||*-reading-ad.qznovelvod.com^
-||ads*-normal-l*.zijieapi.com^
+
 ||*-misc-l*.fqnovel.com^
 ||i.snssdk.com^
 ||is.snssdk.com^
@@ -27,8 +31,13 @@
 ||oceanengine.com^
 ||mon.toutiaocloud.net^
 ||mon.toutiaocloud.com^
+
+||ads*-normal-l*.zijieapi.com^
 ||applog.zijieapi.com^
 ||pc-mon.zijieapi.com^
+||ads3-normal-hl.zijieapi.com^       
+||ads5-normal-hl.zijieapi.com^
+
 ||applog-lb-v3.hl.bytelb.net^
 ||applog-lb-v3.lf.bytelb.net^
 ||direct.toutiao-other-v3.lq.bytelb.net^
@@ -158,8 +167,8 @@
 @@||hub5emu.sandai.net^
 @@||idx.m.hub.sandai.net^
 @@||p2sp.xunlei.com^
-@@||p3-novel.byteimg.com^
-@@||p6-novel.byteimg.com^
+@@||p3-novel..com^
+@@||p6-novel..com^
 @@||p9-novel.byteimg.com^
 @@||p3-novel-sign.byteimg.com^
 @@||p6-novel-sign.byteimg.com^
