@@ -132,6 +132,7 @@
 ||mssdk.volces.com.queniusz.com^
 
 
+@@||webcast5-open-hl.douyin.com^$important
 @@||*-reading.qznovelvod.com^
 @@||*-iosreadingvideo.qznovelvod.com^
 @@||*-reading-video.qznovelvod.com^
