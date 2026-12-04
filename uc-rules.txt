@@ -139,9 +139,6 @@
 @@||douyinvod.com^
 @@||imagex.bytedanceapi.com^
 @@||bytedance.com^$important
-@@||p3-novel.byteimg.com^
-@@||p6-novel.byteimg.com^
-@@||p*-novel-sign.byteimg.com^
 @@||bytegecko.com^
 @@||bytescm.com^
 @@||tos-lf-x.snssdk.com^
