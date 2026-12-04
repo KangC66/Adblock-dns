@@ -141,8 +141,6 @@
 ||mssdk.volces.com.queniusz.com^
 
 
-@@||imagex.bytedanceapi.com^
-@@||bytedance.com^$important
 @@||bytegecko.com^
 @@||bytescm.com^
 @@||tos-lf-x.snssdk.com^
