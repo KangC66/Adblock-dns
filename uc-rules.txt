@@ -137,9 +137,6 @@
 
 
 @@||webcast5-open-hl.douyin.com^$important
-@@||*-reading.qznovelvod.com^
-@@||*-iosreadingvideo.qznovelvod.com^
-@@||*-reading-video.qznovelvod.com^
 @@||douyinvod.com^
 @@||imagex.bytedanceapi.com^
 @@||bytedance.com^$important
