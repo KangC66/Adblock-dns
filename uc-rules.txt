@@ -1,3 +1,9 @@
+||toutiaostatic.com^$important
+||lf26-stark-cdn.bdgp.cc^
+||superpande.com^
+||douyinliving.com^
+
+
 ||pangolin-sdk-toutiao.com^
 ||pangolin-sdk-toutiao1.com^
 ||pangolin-sdk-toutiao-b.com^
