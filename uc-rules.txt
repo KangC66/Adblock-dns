@@ -1,10 +1,11 @@
+||p3-webcast.douyinpic.com^
+||pureniox.cn^
+
 ||qrstuvwxyzab.com^
 ||pureniox.cn^
 ||qiezibenpao.com^
-
 ||webcast5-open-hl.douyin.com^
 ||p3-webcast.douyinpic.com^
-
 ||toutiaostatic.com^$important
 ||lf26-stark-cdn.bdgp.cc^
 ||superpande.com^
@@ -166,3 +167,10 @@
 @@||hub5emu.sandai.net^
 @@||idx.m.hub.sandai.net^
 @@||p2sp.xunlei.com^
+@@||p3-novel.byteimg.com^
+@@||p6-novel.byteimg.com^
+@@||p9-novel.byteimg.com^
+@@||p3-novel-sign.byteimg.com^
+@@||p6-novel-sign.byteimg.com^
+@@||p9-novel-sign.byteimg.com^
+
