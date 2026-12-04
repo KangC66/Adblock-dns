@@ -1,7 +1,6 @@
 
 ||webcast5-open-hl.douyin.com^
 ||p3-webcast.douyinpic.com^
-||ydycdn.cn^
 
 ||toutiaostatic.com^$important
 ||lf26-stark-cdn.bdgp.cc^
