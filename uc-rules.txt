@@ -1,5 +1,5 @@
 
-||p3-ad-sign.byteimg.com^          
+
 ||wanzi.com^
 
 
@@ -167,9 +167,5 @@
 @@||p2sp.xunlei.com^
 @@||p3-novel..com^
 @@||p6-novel..com^
-@@||p9-novel.byteimg.com^
-@@||p3-novel-sign.byteimg.com^
-@@||p6-novel-sign.byteimg.com^
-@@||p9-novel-sign.byteimg.com^
 @@||opt.doubao.com^$important
 @@||mcs.doubao.com^$important
