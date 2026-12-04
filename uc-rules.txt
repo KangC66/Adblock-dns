@@ -1,15 +1,11 @@
-||p3-webcast.douyinpic.com^
-||pureniox.cn^
 
+||pureniox.cn^
 ||qrstuvwxyzab.com^
 ||pureniox.cn^
 ||qiezibenpao.com^
-||webcast5-open-hl.douyin.com^
-||p3-webcast.douyinpic.com^
 ||toutiaostatic.com^$important
 ||lf26-stark-cdn.bdgp.cc^
 ||superpande.com^
-||douyinliving.com^
 ||pangolin-sdk-toutiao.com^
 ||pangolin-sdk-toutiao1.com^
 ||pangolin-sdk-toutiao-b.com^
@@ -136,8 +132,6 @@
 ||mssdk.volces.com.queniusz.com^
 
 
-@@||webcast5-open-hl.douyin.com^$important
-@@||douyinvod.com^
 @@||imagex.bytedanceapi.com^
 @@||bytedance.com^$important
 @@||bytegecko.com^
