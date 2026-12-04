@@ -169,3 +169,4 @@
 @@||p6-novel..com^
 @@||opt.doubao.com^$important
 @@||mcs.doubao.com^$important
+@@||imagex.bytedanceapi.com^$important
