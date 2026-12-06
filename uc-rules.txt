@@ -170,3 +170,6 @@
 @@||opt.doubao.com^$important
 @@||mcs.doubao.com^$important
 @@||imagex.bytedanceapi.com^$important
+@@||wximg.wxs.qq.com^$important
+@@||apd-pcdnwxstat.teg.tencent-cloud.net^$important
+@@||apd-pcdnwxnat.teg.tencent-cloud.net^$important
