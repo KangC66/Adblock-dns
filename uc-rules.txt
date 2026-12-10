@@ -173,3 +173,7 @@
 @@||wximg.wxs.qq.com^$important
 @@||apd-pcdnwxstat.teg.tencent-cloud.net^$important
 @@||apd-pcdnwxnat.teg.tencent-cloud.net^$important
+@@||apd-pcdnwxlogin.teg.tencent-cloud.net^$important
+
+
+
