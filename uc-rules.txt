@@ -140,6 +140,33 @@
 ||events.telemetry.data.nvidia.cn^
 ||mssdk.volces.com.queniusz.com^
 
+! -------- Windows 更新、安装介质、CDN --------
+@@||dl.delivery.mp.microsoft.com^
+@@||swdl.delivery.mp.microsoft.com^
+@@||delivery.mp.microsoft.com^
+@@||download.microsoft.com^
+@@||software-download.microsoft.com^
+@@||windowsupdate.com^
+@@||update.microsoft.com^
+@@||download.windowsupdate.com^
+@@||ctldl.windowsupdate.com^
+@@||emdl.ws.microsoft.com^
+
+! -------- 微软账号、许可验证 --------
+@@||login.live.com^
+@@||login.microsoftonline.com^
+@@||account.microsoft.com^
+
+! -------- 商店、传递优化 --------
+@@||officecdn.microsoft.com^
+@@||cdn.office.net^
+@@||manage.microsoft.com^
+
+! -------- 系统联网检测 --------
+@@||www.msftconnecttest.com^
+@@||www.msftncsi.com^
+
+
 
 @@||bytegecko.com^
 @@||bytescm.com^
