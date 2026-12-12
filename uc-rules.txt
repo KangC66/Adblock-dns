@@ -202,5 +202,5 @@
 @@||apd-pcdnwxnat.teg.tencent-cloud.net^$important
 @@||apd-pcdnwxlogin.teg.tencent-cloud.net^$important
 @@||jpush.cn^$important
-
-
+@@||z2v.ip.dnspod.net^
+@@||d-gm.mmstat.com^$important
