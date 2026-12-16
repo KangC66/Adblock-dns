@@ -148,6 +148,11 @@
 ||events.telemetry.data.nvidia.cn^
 ||mssdk.volces.com.queniusz.com^
 
+! -------- 重要 UC 白名单--------
+@@||api.c.uc.cn^
+@@||iflow.uczzd.cn^
+@@||m.uczzd.cn^
+
 ! -------- Windows 更新、安装介质、CDN --------
 @@||dl.delivery.mp.microsoft.com^
 @@||swdl.delivery.mp.microsoft.com^
