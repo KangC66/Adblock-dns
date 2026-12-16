@@ -6,6 +6,12 @@
 ||webcast5-open-lf.douyin.com^
 ||webcast3-open-lf.douyin.com^
 ! -------- 重要广告 UC --------
+||1rtb.net^
+||fancyapi.com^
+||partner.uc.cn^
+||sdk-log.partner.sm.cn^
+||u.ucfly.com^
+||u.uc123.com^
 
 
 ||wanzi.com^
@@ -153,7 +159,9 @@
 @@||iflow.uczzd.cn^
 @@||m.uczzd.cn^
 @@||drama.video.ums.uc.cn^
-
+@@||drama-api.uc.cn^
+@@||image.zzd.sm.cn^
+@@||image.uczzd.cn^
 
 ! -------- Windows 更新、安装介质、CDN --------
 @@||dl.delivery.mp.microsoft.com^
