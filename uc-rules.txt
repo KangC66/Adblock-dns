@@ -155,13 +155,20 @@
 ||mssdk.volces.com.queniusz.com^
 
 ! -------- 重要 UC 白名单--------
+@@||drama.video.ums.uc.cn^
+@@||client.tv.uc.cn^
+@@||drama-api.uc.cn^
 @@||api.c.uc.cn^
 @@||iflow.uczzd.cn^
 @@||m.uczzd.cn^
-@@||drama.video.ums.uc.cn^
-@@||drama-api.uc.cn^
-@@||image.zzd.sm.cn^
 @@||image.uczzd.cn^
+@@||api.mp.uc.cn^
+@@||ff.uc.cn^
+@@||img.v.uc.cn^
+@@||image.uc.cn^
+@@||images.uc.cn^
+@@||uc.cmd^
+
 
 ! -------- Windows 更新、安装介质、CDN --------
 @@||dl.delivery.mp.microsoft.com^
@@ -194,10 +201,6 @@
 @@||bytegecko.com^
 @@||bytescm.com^
 @@||tos-lf-x.snssdk.com^
-@@||drama-api.uc.cn^
-@@||story-api.uc.cn^
-@@||napi.uc.cn^
-@@||coral-task.uc.cn^
 @@||pan.quark.cn^
 @@||mclick.simba.taobao.com^
 @@||weather.api.moji.com^
