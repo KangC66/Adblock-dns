@@ -1,4 +1,9 @@
-
+||ecombdimg.com^
+||ecombdapi.com^
+||pitaya.bytedance.com^
+||webcast.amemv.com^
+||webcast5-open-lf.douyin.com^
+||webcast3-open-lf.douyin.com^
 
 ||wanzi.com^
 ||t.yangkeduo.com^$important
