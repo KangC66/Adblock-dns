@@ -152,6 +152,8 @@
 @@||api.c.uc.cn^
 @@||iflow.uczzd.cn^
 @@||m.uczzd.cn^
+@@||drama.video.ums.uc.cn^
+
 
 ! -------- Windows 更新、安装介质、CDN --------
 @@||dl.delivery.mp.microsoft.com^
