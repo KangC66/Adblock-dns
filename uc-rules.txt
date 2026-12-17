@@ -170,6 +170,8 @@
 ||z2v.ip.dnspod.net^
 
 ! -------- 白名单规则 --------
+@@||ca.iadsdk.apple.com^$important
+@@||collector.github.com^$important
 @@||api.c.uc.cn^
 @@||api.mp.uc.cn^
 @@||bytegecko.com^
