@@ -1,3 +1,27 @@
+! ===== 2026-12-17 新增：广告联盟 SDK =====
+||pangolin-sdk-toutiao.com^
+||pangolin-sdk-toutiao1.com^
+||pangolin-sdk-toutiao-b.com^
+||pglstatp-toutiao.com^
+||gdt.qq.com^
+||e.qq.com^
+||dsp-x.jd.com^
+||xlog.jd.com^
+||janapi.jd.com^
+||tanx.com^
+||mobads.baidu.com^
+||mobads-logs.baidu.com^
+||e.kuaishou.com^
+||e.kuaishou.cn^
+||1rtb.com^
+||1rtb.cn^
+||yunxish.com^
+||iggrowth.cn^
+||px.ucweb.com^
+||applog-perf.uc.cn^
+||applogios.uc.cn^
+||track.uc.cn^
+
 ! -------- 重要广告 红果短剧 --------
 ||ecombdimg.com^
 ||ecombdapi.com^
