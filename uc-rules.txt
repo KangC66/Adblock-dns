@@ -1,4 +1,9 @@
 ! ===== 2026-12-17 新增：广告联盟 SDK =====
+||ecombdimg.com^
+||ecombdapi.com^
+||ads5-normal-lf.zijieapi.com^
+||ads3-normal-lf.zijieapi.com^
+
 ||1rtb.cn^
 ||1rtb.com^
 ||app.appsflyer.com^
