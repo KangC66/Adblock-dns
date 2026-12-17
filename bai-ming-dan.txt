@@ -1,46 +1,60 @@
-! ==============================================
-! 豆包 & 字节系放行（图片上传修复）
-! ==============================================
-
-@@||bytegecko.com^$important
-@@||vegslb.com^$important
-@@||*.doubao.com^$important
-@@||*.doubaocdn.com^$important
-@@||*.byteimg.com^$important
-@@||*.byteacctimg.com^$important
-@@||*.zijieapi.com^$important
-@@||lf-flow-web-cdn.doubao.com^$important
-@@||imagex.bytedanceapi.com^$important
-@@||*-flow-imagex-sign.byteimg.com^$important
-
-@@||u.ucfly.com^$important
-@@||u.uc123.com^$important
-@@||g.live.com^$important
-@@||xp.apple.com^$important
-@@||dns.weixin.qq.com.cn^$important
-@@||audid-api.taobao.com^$important
-
-! ==============================================
-! 微信/小程序
-! ==============================================
-@@||*.weixin.qq.com^$important
-@@||*.wx.qq.com^$important
-@@||*.qpic.cn^$important
-@@||wx.qlogo.cn^$important
-@@||servicewechat.com^$important
-
-! ==============================================
-! 支付宝
-! ==============================================
-@@||*.alipay.com^$important
-
-! ==============================================
-! iCloud（Apple跟踪拦截误杀时放行）
-! ==============================================
-@@||*.icloud.com^$important
-
-! ==============================================
-! 抖音基础业务（anti-AD极易误杀）
-! ==============================================
-@@||*.douyin.com^$important
-
+@@||ca.iadsdk.apple.com^$important
+@@||collector.github.com^$important
+@@||api.c.uc.cn^
+@@||api.mp.uc.cn^
+@@||bytegecko.com^
+@@||bytescm.com^
+@@||chynet.net^
+@@||client.tv.uc.cn^
+@@||cdn.office.net^
+@@||ctldl.windowsupdate.com^
+@@||delivery.mp.microsoft.com^
+@@||dl.delivery.mp.microsoft.com^
+@@||download.microsoft.com^
+@@||download.windowsupdate.com^
+@@||drama-api.uc.cn^
+@@||drama.video.ums.uc.cn^
+@@||emdl.ws.microsoft.com^
+@@||feishu.cn^
+@@||feishu.net^
+@@||feishucdn.com^
+@@||ff.uc.cn^
+@@||geo.asus.com^
+@@||hub5btmain.sandai.net^
+@@||hub5emu.sandai.net^
+@@||hub5pnc.sandai.net^
+@@||idx.m.hub.sandai.net^
+@@||image.uc.cn^
+@@||image.uczzd.cn^
+@@||images.uc.cn^
+@@||img.v.uc.cn^
+@@||immersivetranslate.com^
+@@||larksuite.com^
+@@||login.live.com^
+@@||login.microsoftonline.com^
+@@||manage.microsoft.com^
+@@||m.uczzd.cn^
+@@||mcs.doubao.com^
+@@||officecdn.microsoft.com^
+@@||opt.doubao.com^
+@@||pan.quark.cn^
+@@||p3-flow-imagex-sign.byteimg.com^
+@@||p2sp.xunlei.com^
+@@||software-download.microsoft.com^
+@@||swdl.delivery.mp.microsoft.com^
+@@||tos-lf-x.snssdk.com^
+@@||uc.cmd^
+@@||update.microsoft.com^
+@@||weather.api.moji.com^
+@@||windowsupdate.com^
+@@||www.msftconnecttest.com^
+@@||www.msftncsi.com^
+@@||xfile2.a.88cdn.com^
+@@||yasuo.360.cn^
+@@||jpush.cn^
+@@||wximg.wxs.qq.com^
+@@||apd-pcdnwxlogin.teg.tencent-cloud.net^
+@@||apd-pcdnwxnat.teg.tencent-cloud.net^
+@@||apd-pcdnwxstat.teg.tencent-cloud.net^
+@@||account.microsoft.com^
+@@||imagex.bytedanceapi.com^
