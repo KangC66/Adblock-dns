@@ -1,3 +1,49 @@
+||dailygn.com^
+||mgsdk.dailygn.com^
+||lf3-mgsdk.dailygn.com^
+! --- 巨量广告服务端（hl 才是安卓/iOS 实际区服）---
+||ad.zijieapi.com^
+||ads3-normal-lf.zijieapi.com^
+||ads5-normal-lf.zijieapi.com^
+||ads3-normal-hl.zijieapi.com^
+||ads5-normal-hl.zijieapi.com^
+! --- 广告素材签名 CDN ---
+||p3-ad-sign.byteimg.com^
+||p9-ad-sign.byteimg.com^
+||p26-ad-sign.byteimg.com^
+||ad-sign.byteimg.com^
+||ad-sign.douyinpic.com^
+! --- 抖音电商（商城 / 带货卡）---
+||ecombdimg.com^
+||ecombdapi.com^
+! --- 穿山甲 / 巨量 SDK ---
+||pangolin-sdk-toutiao.com^
+||pangolin-sdk-toutiao-b.com^
+||pglstatp-toutiao.com^
+||vas.snssdk.com^
+! --- 第三方广告联盟 ---
+||gdt.qq.com^
+||sdk.e.qq.com^
+||et.tanx.com^
+||opehs.tanx.com^
+||dsp-x.jd.com^
+||xlog.jd.com^
+||mobads.baidu.com^
+||mobads-logs.baidu.com^
+||open.e.kuaishou.com^
+||sdk.1rtb.net^
+||g.fancyapi.com^
+||dig.bdurl.net^
+||media-show.zxzt123.com^
+||58iclick.com^
+||pitaya.bytedance.com^
+! ========== 三、可选开关 ==========
+! 商城能用（会看到带货商品，不是广告联盟）：把下面这行的 ! 去掉
+! @@||ecombdapi.com^
+! 小游戏素材签名（拦了更干净，但可能让"游戏中心"入口图空一块）
+||p3-mgsdk-sign.byteimg.com^
+
+
 ! ===== 2026-12-17 新增：广告联盟 SDK =====
 ||ecombdimg.com^
 ||ecombdapi.com^
