@@ -3,6 +3,7 @@
 ||ecombdapi.com^
 ||ads5-normal-lf.zijieapi.com^
 ||ads3-normal-lf.zijieapi.com^
+||58iclick.com^
 
 ||1rtb.cn^
 ||1rtb.com^
