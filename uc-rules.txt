@@ -8,6 +8,7 @@
 ||ads3-normal-hl.zijieapi.com^
 ||ads5-normal-hl.zijieapi.com^
 ! --- 广告素材签名 CDN ---
+||v5-se-sjy-daily-reading-ad.qznovelvod.com^
 ||p3-ad-sign.byteimg.com^
 ||p9-ad-sign.byteimg.com^
 ||p26-ad-sign.byteimg.com^
@@ -193,7 +194,7 @@
 ||zlink.ugdk.cn^
 ||zqtekun.uyunad.com^
 ||*-misc-l*.fqnovel.com^
-||*-reading-ad.qznovelvod.com^
+||v5-ex-reading-ad.qznovelvod.com^
 ||adjs-default-scd.e.kuaishou.com^
 ||adtrack.qianwen.com^
 ||ad.51wnl-cq.com^
