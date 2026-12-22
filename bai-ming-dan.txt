@@ -1,3 +1,4 @@
+@@||app-monitor.ele.me^
 @@||down.sandai.net^
 @@||ca.iadsdk.apple.com^
 @@||collector.github.com^
