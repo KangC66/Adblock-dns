@@ -1,5 +1,6 @@
-@@||ca.iadsdk.apple.com^$important
-@@||collector.github.com^$important
+@@||down.sandai.net^
+@@||ca.iadsdk.apple.com^
+@@||collector.github.com^
 @@||api.c.uc.cn^
 @@||api.mp.uc.cn^
 @@||bytegecko.com^
