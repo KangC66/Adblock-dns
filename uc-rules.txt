@@ -1,8 +1,10 @@
+
+||ad-ops.cdn.bcebos.com^
+||ecom.map.baidu.com/ad-ops/*
+||lbsugc.cdn.bcebos.com/ad_ops/*
 ||p26-orange-sign.byteimg.com^
 ||p3-mgsdk-sign.byteimg.com^
 ||v5-se-sjy-daily-reading-ad.qznovelvod.com^
-
-
 ||dailygn.com^
 ||mgsdk.dailygn.com^
 ||lf3-mgsdk.dailygn.com^
